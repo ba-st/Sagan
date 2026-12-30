@@ -36,40 +36,40 @@ BaselineOfSagan >> projectClass [
 { #category : 'initialization' }
 BaselineOfSagan >> setUpDependencies: spec [
 
-	spec
-		baseline: 'Kepler' with: [ spec repository: 'github://ba-st/Kepler:v8' ];
-		project: 'Kepler-Core' copyFrom: 'Kepler' with: [ spec loads: 'Core' ];
-		project: 'Kepler-SUnit' copyFrom: 'Kepler' with: [ spec loads: 'Dependent-SUnit-Extensions' ].
+  spec
+    baseline: 'Kepler' with: [ spec repository: 'github://ba-st/Kepler:v9' ];
+    project: 'Kepler-Core' copyFrom: 'Kepler' with: [ spec loads: 'Core' ];
+    project: 'Kepler-SUnit' copyFrom: 'Kepler' with: [ spec loads: 'Dependent-SUnit-Extensions' ].
 
-	spec
-		baseline: 'ObjectPool' with: [ spec repository: 'github://ba-st-dependencies/ObjectPool:v3' ];
-		project: 'ObjectPool-Core' copyFrom: 'ObjectPool' with: [ spec loads: 'Core' ].
+  spec
+    baseline: 'ObjectPool' with: [ spec repository: 'github://ba-st-dependencies/ObjectPool:v4' ];
+    project: 'ObjectPool-Core' copyFrom: 'ObjectPool' with: [ spec loads: 'Core' ].
 
-	spec
-		baseline: 'Buoy' with: [ spec repository: 'github://ba-st/Buoy:v8' ];
-		project: 'Buoy-SUnit' copyFrom: 'Buoy' with: [ spec loads: 'Dependent-SUnit-Extensions' ];
-		project: 'Buoy-Tools' copyFrom: 'Buoy' with: [ spec loads: 'Tools' ].
+  spec
+    baseline: 'Buoy' with: [ spec repository: 'github://ba-st/Buoy:v9' ];
+    project: 'Buoy-SUnit' copyFrom: 'Buoy' with: [ spec loads: 'Dependent-SUnit-Extensions' ];
+    project: 'Buoy-Tools' copyFrom: 'Buoy' with: [ spec loads: 'Tools' ].
 
-	spec
-		baseline: 'Glorp' with: [ spec repository: 'github://ba-st-dependencies/Glorp:v9' ];
-		project: 'Glorp-Core' copyFrom: 'Glorp' with: [ spec loads: 'Core' ].
+  spec
+    baseline: 'Glorp' with: [ spec repository: 'github://ba-st-dependencies/Glorp:v9' ];
+    project: 'Glorp-Core' copyFrom: 'Glorp' with: [ spec loads: 'Core' ].
 
-	spec
-		baseline: 'P3' with: [ spec repository: 'github://ba-st-dependencies/P3:v1' ];
-		project: 'Glorp P3' copyFrom: 'P3' with: [ spec loads: 'glorp' ].
+  spec
+    baseline: 'P3' with: [ spec repository: 'github://ba-st-dependencies/P3:v2' ];
+    project: 'Glorp P3' copyFrom: 'P3' with: [ spec loads: 'glorp' ].
 
-	spec
-		baseline: 'SQLite3' with: [ spec repository: 'github://ba-st-dependencies/Pharo-SQLite3:v2' ];
-		project: 'Glorp SQLite3' copyFrom: 'SQLite3' with: [ spec loads: 'glorp' ].
+  spec
+    baseline: 'SQLite3' with: [ spec repository: 'github://ba-st-dependencies/Pharo-SQLite3:v2' ];
+    project: 'Glorp SQLite3' copyFrom: 'SQLite3' with: [ spec loads: 'glorp' ].
 
-	spec
-		baseline: 'Bell' with: [ spec repository: 'github://ba-st/Bell:v4' ];
-		project: 'Bell-Core' copyFrom: 'Bell' with: [ spec loads: 'Deployment' ];
-		project: 'Bell-SUnit' copyFrom: 'Bell' with: [ spec loads: 'Dependent-SUnit-Extensions' ].
+  spec
+    baseline: 'Bell' with: [ spec repository: 'github://ba-st/Bell:v5' ];
+    project: 'Bell-Core' copyFrom: 'Bell' with: [ spec loads: 'Deployment' ];
+    project: 'Bell-SUnit' copyFrom: 'Bell' with: [ spec loads: 'Dependent-SUnit-Extensions' ].
 
-	spec
-		baseline: 'Hyperspace' with: [ spec repository: 'github://ba-st/Hyperspace:v8' ];
-		project: 'Hyperspace-Deployment' copyFrom: 'Hyperspace' with: [ spec loads: 'Deployment' ]
+  spec
+    baseline: 'Hyperspace' with: [ spec repository: 'github://ba-st/Hyperspace:v9' ];
+    project: 'Hyperspace-Deployment' copyFrom: 'Hyperspace' with: [ spec loads: 'Deployment' ]
 ]
 
 { #category : 'initialization' }
